@@ -1,0 +1,58 @@
+[
+  {
+    "id": "4k",
+    "name": "4K小盒子",
+    "urls": ["http://xhztv.top/4k.json"]
+  },
+  {
+    "id": "xiaohezi",
+    "name": "小盒子",
+    "urls": ["http://xhztv.top/xhz"]
+  },
+  {
+    "id": "wangerxiao",
+    "name": "王二小",
+    "urls": [
+      "https://d.kstore.dev/download/9280/wex.json",
+      "http://tvbox.王二小放牛娃.top"
+    ]
+  },
+  {
+    "id": "laoliubei",
+    "name": "老刘备",
+    "urls": ["https://raw.liucn.cc/box/m.json"]
+  },
+  {
+    "id": "xiaoma",
+    "name": "小马",
+    "urls": ["https://szyyds.cn/tv/x.json", "http://szyyds.cn/tv/x.json"]
+  },
+  {
+    "id": "feimao",
+    "name": "肥猫",
+    "urls": ["https://6296.kstore.vip/facat.json", "http://肥猫.com"]
+  },
+  {
+    "id": "jundie",
+    "name": "俊佬",
+    "urls": ["http://home.jundie.top:81/top98.json"]
+  },
+  {
+    "id": "gaotian",
+    "name": "高天流云",
+    "urls": [
+      "https://gh-proxy.com/https://raw.githubusercontent.com/gaotianliuyun/gao/master/js.json",
+      "https://ghproxy.net/https://raw.githubusercontent.com/gaotianliuyun/gao/master/js.json"
+    ]
+  },
+  {
+    "id": "shiguang",
+    "name": "拾光多仓",
+    "urls": ["http://xmbjm.fh4u.org/dc.txt"]
+  },
+  {
+    "id": "tinghao",
+    "name": "挺好多仓",
+    "urls": ["http://ztha.top/TVBox/GYCK.json"]
+  }
+]

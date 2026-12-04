@@ -1,0 +1,32 @@
+{
+  "_说明": "block_api 命中站点 api 就删；block_name_keywords 命中站点名就删；extra_ads 会拼进 ads 黑名单",
+  "block_api": [
+    "csp_notice",
+    "csp_config",
+    "csp_push",
+    "csp_market"
+  ],
+  "block_name_keywords": [
+    "公告",
+    "推送",
+    "公众号",
+    "加群",
+    "广告",
+    "赞助",
+    "收费",
+    "贩卖",
+    "购买",
+    "推广",
+    "福利",
+    "引流",
+    "关注"
+  ],
+  "extra_ads": [
+    "hm.baidu.com",
+    "cnzz.com",
+    "umeng.com",
+    "gdt.qq.com"
+  ],
+  "max_sites": 400,
+  "max_multi_entries": 150
+}

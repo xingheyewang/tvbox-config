@@ -1,0 +1,109 @@
+{
+  "updated": "2026-12-04 22:21:43",
+  "ok": 10,
+  "total": 10,
+  "entries": 76,
+  "sites": 400,
+  "sources": [
+    {
+      "id": "4k",
+      "name": "4K小盒子",
+      "ok": true,
+      "cached": false,
+      "kind": "单仓",
+      "url": "http://xhztv.top/4k.json",
+      "sites": 53,
+      "error": ""
+    },
+    {
+      "id": "xiaohezi",
+      "name": "小盒子",
+      "ok": true,
+      "cached": false,
+      "kind": "单仓",
+      "url": "http://xhztv.top/xhz",
+      "sites": 54,
+      "error": ""
+    },
+    {
+      "id": "wangerxiao",
+      "name": "王二小",
+      "ok": true,
+      "cached": false,
+      "kind": "单仓",
+      "url": "https://d.kstore.dev/download/9280/wex.json",
+      "sites": 98,
+      "error": ""
+    },
+    {
+      "id": "laoliubei",
+      "name": "老刘备",
+      "ok": true,
+      "cached": false,
+      "kind": "单仓",
+      "url": "https://raw.liucn.cc/box/m.json",
+      "sites": 234,
+      "error": ""
+    },
+    {
+      "id": "xiaoma",
+      "name": "小马",
+      "ok": true,
+      "cached": false,
+      "kind": "单仓",
+      "url": "https://szyyds.cn/tv/x.json",
+      "sites": 62,
+      "error": ""
+    },
+    {
+      "id": "feimao",
+      "name": "肥猫",
+      "ok": true,
+      "cached": false,
+      "kind": "单仓",
+      "url": "https://6296.kstore.vip/facat.json",
+      "sites": 40,
+      "error": ""
+    },
+    {
+      "id": "jundie",
+      "name": "俊佬",
+      "ok": true,
+      "cached": false,
+      "kind": "单仓",
+      "url": "http://home.jundie.top:81/top98.json",
+      "sites": 24,
+      "error": ""
+    },
+    {
+      "id": "gaotian",
+      "name": "高天流云",
+      "ok": true,
+      "cached": false,
+      "kind": "单仓",
+      "url": "https://gh-proxy.com/https://raw.githubusercontent.com/gaotianliuyun/gao/master/js.json",
+      "sites": 298,
+      "error": ""
+    },
+    {
+      "id": "shiguang",
+      "name": "拾光多仓",
+      "ok": true,
+      "cached": false,
+      "kind": "多仓",
+      "url": "http://xmbjm.fh4u.org/dc.txt",
+      "sites": 0,
+      "error": ""
+    },
+    {
+      "id": "tinghao",
+      "name": "挺好多仓",
+      "ok": true,
+      "cached": false,
+      "kind": "多仓",
+      "url": "http://ztha.top/TVBox/GYCK.json",
+      "sites": 0,
+      "error": ""
+    }
+  ]
+}
