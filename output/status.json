@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-25 14:53:54",
+  "updated": "2026-12-25 20:40:42",
   "ok": 8,
   "total": 10,
   "entries": 76,
@@ -73,7 +73,7 @@
       "kind": "-",
       "url": "",
       "sites": 0,
-      "error": "<urlopen error [Errno 113] No route to host> [http://home.jundie.top:81/top98.json]"
+      "error": "<urlopen error timed out> [http://home.jundie.top:81/top98.json]"
     },
     {
       "id": "gaotian",
