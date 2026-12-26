@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-26 14:40:35",
-  "ok": 8,
+  "updated": "2026-12-26 20:35:53",
+  "ok": 9,
   "total": 10,
   "entries": 76,
   "sites": 400,
@@ -68,12 +68,12 @@
     {
       "id": "jundie",
       "name": "俊佬",
-      "ok": false,
-      "cached": true,
-      "kind": "-",
-      "url": "",
-      "sites": 0,
-      "error": "<urlopen error timed out> [http://home.jundie.top:81/top98.json]"
+      "ok": true,
+      "cached": false,
+      "kind": "单仓",
+      "url": "http://home.jundie.top:81/top98.json",
+      "sites": 24,
+      "error": ""
     },
     {
       "id": "gaotian",
